@@ -28,6 +28,9 @@ Record and restore window and workspace containment structure in i3-wm
 %set_build_flags
 %make_build -f fedora/Makefile build
 
+%check
+make -f fedora/Makefile check
+
 %install
 %make_install -f fedora/Makefile PREFIX=%{_prefix} LIBDIR=%{_libdir} SYSCONFDIR=%{_sysconfdir}
 # single-binary compiled package: own everything the build installed
@@ -38,5 +41,5 @@ Record and restore window and workspace containment structure in i3-wm
 %files -f i3-snapshot.files
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 1.1.1-1
+* Mon Dec 07 2026 Joseph Moon <joemoonmeta@meta.com> - 1.1.1-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
