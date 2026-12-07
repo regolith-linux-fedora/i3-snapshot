@@ -27,7 +27,7 @@ build:
 
 .PHONY: check
 check:
-	@echo 'no upstream tests'
+	ctest --test-dir $(BUILDDIR) --output-on-failure
 
 .PHONY: install-stage
 install-stage:
